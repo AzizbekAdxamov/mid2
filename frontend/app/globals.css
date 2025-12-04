@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0f172a;
+  --foreground: #e2e8f0;
+}
+
+body {
+  background: radial-gradient(circle at top left, rgba(59, 130, 246, 0.15), transparent 35%),
+    radial-gradient(circle at bottom right, rgba(16, 185, 129, 0.15), transparent 35%),
+    var(--background);
+  color: var(--foreground);
+  min-height: 100vh;
+}
+
+.glass {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
